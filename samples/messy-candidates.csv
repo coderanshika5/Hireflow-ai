@@ -1,0 +1,8 @@
+Name,Email,Phone,Job,Notice Period,Stage,Skills,Experience
+"  Priya Sharma  ",PRIYA@EXAMPLE.COM,+91 98765 43210,Frontend Engineer,15 days,applied,"React, JS",2
+Rahul Singh,rahul@example.com,98765,Backend Engineer,30,Interview,Node.js,1.5
+Priya Sharma,priya@example.com,9876543210,Frontend Engineer,15,Applied,React,2
+Neha Gupta,neha@example.com,9876543212,Frontend Engineer,Immediate,short listed,React,1
+Aman Verma,not-an-email,,Backend Engineer,20,unknown,Python,1
+Dev Mehta,dev@example.com,,Backend Engineer,2 weeks,screening,"Node.js, SQL",3
+Sara Khan,sara@example.com,,Backend Engineer,,offered,Python,2
